@@ -1,0 +1,100 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Norse Bold', sans-serif;
+  display: flex;
+  height: 100vh;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  width: 100%;
+}
+
+/* Sidebar */
+.sidebar {
+  flex: 1;
+  background: url('images/background.avif') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-box {
+  background-color: rgba(0,0,0,0.6);
+  padding: 20px;
+  text-align: center;
+  color: white;
+}
+
+.logo-box img {
+  width: 100px;
+}
+
+.logo-box h1 {
+  font-size: 2rem;
+  margin-top: 10px;
+}
+
+/* Form Section */
+.form-section {
+  flex: 2;
+  padding: 40px;
+  background-color: #f9f9f9;
+}
+
+.form-section h2 {
+  margin-bottom: 20px;
+}
+
+.form-row {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #E5E7EB;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+input:focus {
+  border-color: blue;
+  box-shadow: 0 0 5px rgba(0,0,255,0.3);
+  outline: none;
+}
+
+input:invalid {
+  border-color: red;
+}
+
+button {
+  background-color: #596D48;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #4a5a3a;
+}
+
+.login-text {
+  margin-top: 20px;
+}
